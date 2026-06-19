@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Le Festin Royal — Restaurant</title>
+  <meta name="description" content="Le Festin Royal, restaurant gastronomique. Découvrez notre menu, notre histoire et contactez-nous." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bt-dark: #2b1d12;
+      --bt-gold: #c79a4b;
+      --bt-cream: #fcf8f1;
+    }
+    body { font-family: 'Poppins', sans-serif; color: var(--bt-dark); }
+    h1, h2, h3, .navbar-brand, .display-3 { font-family: 'Playfair Display', serif; }
+    .navbar-brand { color: var(--bt-gold) !important; font-size: 1.6rem; letter-spacing: .5px; }
+    .nav-link { color: #f3e9da !important; }
+    .nav-link:hover { color: var(--bt-gold) !important; }
+    .navbar-dark { background: var(--bt-dark) !important; }
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(rgba(20,12,5,.55), rgba(20,12,5,.65)),
+        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80') center/cover;
+      display: flex; align-items: center; justify-content: center; text-align: center; color: #fff;
+    }
+    .btn-gold { background: var(--bt-gold); color: #1c130a; border: none; font-weight: 500; }
+    .btn-gold:hover { background: #b3863a; color: #1c130a; }
+    section { padding: 5rem 0; }
+    .section-cream { background: var(--bt-cream); }
+    .menu-card { border: none; box-shadow: 0 10px 30px rgba(0,0,0,.08); transition: transform .25s; height: 100%; }
+    .menu-card:hover { transform: translateY(-6px); }
+    .menu-card img { height: 220px; object-fit: cover; }
+    .price { color: var(--bt-gold); font-weight: 600; }
+    .text-gold { color: var(--bt-gold); }
+    footer { background: var(--bt-dark); color: #f3e9da; }
+    footer a { color: #f3e9da; font-size: 1.3rem; margin: 0 .4rem; }
+    footer a:hover { color: var(--bt-gold); }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Le Festin Royal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="nav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="hero" class="hero">
+    <div class="container">
+      <h1 class="display-3 fw-bold mb-3">Une cuisine d'exception</h1>
+      <p class="lead mb-4">Des saveurs authentiques préparées avec passion</p>
+      <a href="#menu" class="btn btn-gold btn-lg px-4 py-2">Découvrir le menu</a>
+    </div>
+  </header>
+
+  <section id="menu" class="section-cream">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Notre Menu</h2>
+        <p class="text-muted">Une sélection de nos plats signatures</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card">
+            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=600&q=80" alt="Pizza artisanale" class="card-img-top" />
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Pizza Margherita</h5>
+                <span class="price">1400 DA</span>
+              </div>
+              <p class="card-text text-muted">Tomates San Marzano, mozzarella di bufala et basilic frais.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="Pâtes fraîches" class="card-img-top" />
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Tagliatelles Truffe</h5>
+                <span class="price">2200 DA</span>
+              </div>
+              <p class="card-text text-muted">Pâtes fraîches maison, crème et copeaux de truffe noire.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card menu-card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Bol gourmand" class="card-img-top" />
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5 class="card-title">Bowl du Chef</h5>
+                <span class="price">1800 DA</span>
+              </div>
+              <p class="card-text text-muted">Légumes de saison, quinoa et sauce maison aux herbes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=800&q=80" alt="Notre restaurant" class="img-fluid rounded-4 shadow" />
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">À propos de nous</h2>
+          <p class="text-muted">Depuis 1998, Le Festin Royal célèbre la gastronomie dans un cadre chaleureux et élégant. Notre chef sélectionne chaque jour des produits frais et locaux pour vous offrir une expérience culinaire inoubliable.</p>
+          <p class="text-muted">Que ce soit pour un dîner romantique ou une réunion entre amis, notre équipe vous accueille avec passion et savoir-faire.</p>
+          <a href="#contact" class="btn btn-gold mt-2">Réserver une table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-cream">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Contactez-nous</h2>
+        <p class="text-muted">Une question, une réservation ? Écrivez-nous.</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <form onsubmit="event.preventDefault(); this.reset(); alert('Message envoyé, merci !');">
+            <div class="mb-3">
+              <label class="form-label">Nom</label>
+              <input type="text" class="form-control" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold w-100">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 text-center">
+    <div class="container">
+      <div class="mb-2">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+      </div>
+      <p class="mb-0 small">© 2026 Le Festin Royal. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

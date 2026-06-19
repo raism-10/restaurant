@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FLY Gate — Agence de voyage</title>
+  <meta name="description" content="FLY Gate, votre agence de voyage. Destinations de rêve, circuits organisés et conseils sur mesure." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --tv-blue: #0a6e8c;
+      --tv-deep: #073b4c;
+      --tv-sun: #ffb703;
+      --tv-light: #f2f9fb;
+    }
+    body { font-family: 'Nunito', sans-serif; color: #073b4c; }
+    h1, h2, h3, .navbar-brand { font-family: 'Montserrat', sans-serif; }
+    .navbar-brand { color: var(--tv-sun) !important; font-weight: 700; font-size: 1.5rem; }
+    .navbar-dark { background: var(--tv-deep) !important; }
+    .nav-link:hover { color: var(--tv-sun) !important; }
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(rgba(7,59,76,.5), rgba(7,59,76,.6)),
+        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80') center/cover;
+      display: flex; align-items: center; justify-content: center; text-align: center; color: #fff;
+    }
+    .btn-sun { background: var(--tv-sun); color: #073b4c; border: none; font-weight: 700; }
+    .btn-sun:hover { background: #e6a402; color: #073b4c; }
+    section { padding: 5rem 0; }
+    .section-light { background: var(--tv-light); }
+    .dest-card { border: none; box-shadow: 0 10px 30px rgba(0,0,0,.08); transition: transform .25s; height: 100%; }
+    .dest-card:hover { transform: translateY(-6px); }
+    .dest-card img { height: 230px; object-fit: cover; }
+    .text-blue { color: var(--tv-blue); }
+    .accordion-button:not(.collapsed) { background: var(--tv-light); color: var(--tv-blue); }
+    footer { background: var(--tv-deep); color: #e8f3f7; }
+    footer a { color: #e8f3f7; font-size: 1.3rem; margin: 0 .4rem; }
+    footer a:hover { color: var(--tv-sun); }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="bi bi-airplane-fill me-2"></i>FLY Gate</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="nav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#circuits">Circuits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="hero" class="hero">
+    <div class="container">
+      <h1 class="display-3 fw-bold mb-3">Voyagez vers vos rêves</h1>
+      <p class="lead mb-4">Des destinations d'exception et des circuits sur mesure rien que pour vous</p>
+      <a href="#destinations" class="btn btn-sun btn-lg px-4 py-2">Explorer les destinations</a>
+    </div>
+  </header>
+
+  <section id="destinations">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Nos Destinations</h2>
+        <p class="text-muted">Les plus beaux endroits du monde vous attendent</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card dest-card">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=80" alt="Santorin" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title text-blue">Santorin, Grèce</h5>
+              <p class="card-text text-muted">Maisons blanches, couchers de soleil dorés et eaux turquoise de la mer Égée.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card dest-card">
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=600&q=80" alt="Bali" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title text-blue">Bali, Indonésie</h5>
+              <p class="card-text text-muted">Rizières luxuriantes, temples sacrés et plages paradisiaques.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card dest-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80" alt="Paris" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title text-blue">Paris, France</h5>
+              <p class="card-text text-muted">La ville lumière, ses monuments emblématiques et sa gastronomie raffinée.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="circuits" class="section-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Nos Circuits Organisés</h2>
+        <p class="text-muted">Des voyages clés en main pensés par nos experts</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="circuitsAcc">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c1">
+                  Tour des îles grecques — 8 jours
+                </button>
+              </h2>
+              <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#circuitsAcc">
+                <div class="accordion-body">
+                  Naviguez entre Mykonos, Santorin et Naxos. Hébergement, croisière et excursions inclus.
+                  <div class="mt-2"><a href="#contact" class="text-blue fw-semibold">Voir les détails →</a></div>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
+                  Aventure balinaise — 10 jours
+                </button>
+              </h2>
+              <div id="c2" class="accordion-collapse collapse" data-bs-parent="#circuitsAcc">
+                <div class="accordion-body">
+                  Découvrez Ubud, les temples et les plages du sud. Guide francophone et activités au choix.
+                  <div class="mt-2"><a href="#contact" class="text-blue fw-semibold">Voir les détails →</a></div>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3">
+                  Week-end romantique à Paris — 3 jours
+                </button>
+              </h2>
+              <div id="c3" class="accordion-collapse collapse" data-bs-parent="#circuitsAcc">
+                <div class="accordion-body">
+                  Hôtel de charme, dîner croisière sur la Seine et visite guidée des incontournables.
+                  <div class="mt-2"><a href="#contact" class="text-blue fw-semibold">Voir les détails →</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Contactez-nous</h2>
+        <p class="text-muted">Parlez-nous de votre prochain voyage</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <form onsubmit="event.preventDefault(); this.reset(); alert('Demande envoyée, merci ! Un conseiller de l\'agence FLY Gate prendra contact avec vous.');">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Nom</label>
+                <input type="text" class="form-control" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" required />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Destination d'intérêt</label>
+                <select class="form-select">
+                  <option selected>Choisir une destination...</option>
+                  <option>Santorin, Grèce</option>
+                  <option>Bali, Indonésie</option>
+                  <option>Paris, France</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-sun w-100">Envoyer ma demande</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 text-center">
+    <div class="container">
+      <div class="mb-2">
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+      </div>
+      <p class="mb-0 small">© 2026 FLY Gate. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
